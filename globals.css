@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+/* الحفاظ على الألوان عند الطباعة */
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
